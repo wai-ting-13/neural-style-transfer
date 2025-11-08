@@ -75,6 +75,7 @@ conda deactivate;
 ```
 
 **Setup uv environment:**
+
 ```shell
 # Create uv env with config
 cd "${PATH_TO_REPO}";
@@ -83,6 +84,10 @@ uv sync;
 # Run the program
 uv run python/style_transfer.py --content_img content-1.jpg --style_img style-1.jpg --use_gpu
 ```
+
+_Special Concern about Mac_:
+- For Intel Mac, please use `conda` instead of `uv` because `pip` does not support Intel Mac anymore.
+- For Mac with **Metal Performance Shaders (MPS, e.g. Apple silicon)** support, we have not test `uv` yet.
 
 ### Google Colab - Setup with Google Drive
 1. Upload the repo to google drive
